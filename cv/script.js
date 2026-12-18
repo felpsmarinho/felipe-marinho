@@ -72,9 +72,9 @@
 
             respostaInicialInput.value = answerLabel;
             if (choice === 'sim') {
-                cvWelcomeText.textContent = 'Acesso VIP desbloqueado! Bem-vinda ao currículo oficial.';
+                cvWelcomeText.textContent = 'Acesso VIP desbloqueado! Prazer em apresentar-me oficialmente.';
             } else {
-                cvWelcomeText.textContent = 'A curiosidade falou mais alto — sem compromisso!';
+                cvWelcomeText.textContent = 'A curiosidade falou mais alto — sem compromisso, só para conheceres melhor!';
             }
             showView('cv');
         });
@@ -103,7 +103,7 @@
 
             if (nowValidated) {
                 validatedSkills.add(skillName);
-                skillFeedback.textContent = `"${skillName}" marcada para testar ao vivo!`;
+                skillFeedback.textContent = `"${skillName}" marcada na lista de requisitos!`;
             } else {
                 validatedSkills.delete(skillName);
                 skillFeedback.textContent = validatedSkills.size > 0
